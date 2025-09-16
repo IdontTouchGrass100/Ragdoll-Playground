@@ -1,0 +1,217 @@
+<head><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMIAAADCCAIAAACUg4pmAAAQAElEQVR4nOydeXRN1/vGd+dqUYrSkkpraBIUNRRNB00bimprppOWjlql6EJrXMs8VauIouZ5iIgIQgwxJDGGRAwRMQ8xBlUd/D6/u9c3K4sM++aem5xz7n7+sG5u9r33yHnu+z7v8+7hfqGh4TLuFxoaLkPTSMMAaBppGABNIw0DoGmkYQA0jTQMgKaRhgHQNNIwAJpGGgZA00jDAGgaaRgATSMNA6BppGEANI00DICmkYYB0DTSMACaRhoGQNNIwwBoGmkYAE0jDQOgaaRhADSNNAyAppGGAdA00jAAmkYaBkDTKEvcc8899zlw77338phnbt++/d9///3rAI+Fxv+gaZQJChcuXKRIkZIlS1aqVKlixYpPPvlkoUKFeD4tLe3kyZMHDhyIj48/d+7c5cuXr1+/rvkkNI3uANQpV65cYGBgQEBAtWrVChYsmOkw+BQTExMREREVFZWQkHDp0iUPJ9M9QsMBIhC8adGiRdOmTcuWLav4qsTExNDQ0ODg4K1bt5LvhKfiPqEhBLzp0KFD9+7dGzdu/Pjjj6u/sHjx4vXq1fPz84NDR44c+euvv4RHQtNIoH66dev22WefPfvss6hp4TzKlClTu3ZtEiIJ7sqVK8Lz4Ok0Qgn16dOnVatWRYsWFS4ADV65cmUvL6/t27d7IJM8mkbEDzjUtm3brKS0U3jwwQeJZ5R4W7Zs+fPPP4UnwXNp9PDDD3/zzTddu3Z96KGHhEGASU8//TTRKDo6WngSPJdGL7zwwpQpUwzkkMSjjz6Kz3T48OHk5GThMfBQGhUoUGDixIm+vr7CDShVqtQ///xDQLp27ZrwDOSmMLEBGjog3IbXXnutVq1aNFKEZ8ATafTAAw906dJFuBNo7fr167tY/VkInkgjKnM8Q+FmvPLKK0899ZTwDHgijRo0aJA7m9EpILyISfff7xFdS0+k0UsvvSQnfrgVjzzySJUqVbAVhAfA42hEjebj45MHNAIVKlTwEBp53ESRJ554Is9uLdoIOS88AFaKRoaEkMceeyzP6vC8/Kz8hQVohBzmfjzzzDM4McJl5OV95bPyJnvmO0yd1AoXLkxjgSZ8QEBAYGDgzZs3sfWuX78uXABN0zybqchnechcNjPSCO3i5eVVvnx5wg/uy8svv0zLk+eTkpJq164dGRkpXEBqaiqdCpEnOH/+fJ59Vv7CXDQi9lStWrV69erQhdZp6dKlM+Yg1DHWsIs0unjx4rlz5+jDC/cjJSXFQ+ZDmoJGWCxQp27dunXq1HnuueeQQfTJ7x5WsGBB6FWmTJkTJ06I3IIss2PHDjiaBw5kfHy8h0w8MgWNcHuHDh3q5+eX/Txo5Co6CSa5QiNAPOvYsaNwM06dOpWYmHjr1i3hATBFpXbkyBEijcpc+rJly9IOc3GSUFhYGKlNuBkxMTHQ3UMWHpmCRjdu3AgJCVEZiZv3/PPP4w4LF5CWljZz5kzhTvz7779r1651MWpaCGbxjRYuXKhYG5P7aNEL1zBq1Ci31lBRUVFbtmzxkIwmzDP7kerp9ddf9/b2znEkZtLx48dJGdhIIrcgIJFusBLc4UZeuXJl4sSJoaGhnrMA0kRWPQr6nXfeURlJyti2bdvp06eFC9izZw+FIepeGAoqfAgEjTCohMOC9wR5ZKJmCH/9s2fPqowkqfn6+rrY9bx27dqIESMOHDggjAOJkjA5YcKE5ORk+rK4U4YvGTAnTBSNsFh8fHxwdHIcic2NQUxAcqUxQpA4c+YMJRuMLF68uHAZpLDDhw/Pnj07Ojq6Ro0acIhn+BQSqLA7zNV/JiO0a9dOpZ2JQUDdjqISLuDvv/8+evTopUuXKlasWKJECeEaeJ9ly5YRUN98800eS9V14cIFHtjehDQXjaj8Edq0RHIcSc9/165d2MToJOECIC4hBDKVLFmSz3VxzivmO/o6Li6OCCdDHQ0cyJoHNlX+wlw0IgVwO2nH5jiSrzhCJDw83JV6TYKyHCmzfv16HlSrVk22gXMBCL18+XISLrGNd8PcgkNbt24tWrQoCuny5cvCvjAXjWAGtGjRooXKBEVabzNmzDDkiw4DSEPccngpHc5czBOC2eXLlz906NCKFStatmy5atUq4mWbNm0IeNu3b7d38W+6uXncjCpVqqj41NxvbGJcPmEQyD4nT55E31Bq8YAERyDhU247cI8D2byc3xYoUKBq1ap8B0aOHFmrVi38i+Dg4DVr1riYec0P083NQ158/fXXQ4YMUTEGqYmwELn9wj3gYnBES5cuXahQoS5duqgsKaF+nDNnTocOHYKCgghCqDcEn7A7TBeN4ATqBHKodGrLlCmDHKGXLtwDLgZnISkpCeGMV1mpUqUcacQlPffccyRHDKSdO3d6AoeEOediUzfFxsYqDm7fvr1wJ8hTWFn9+/cnQ6lMUUIDQT4sctpqLs73tRDMuG4BlwULmAyiYgEzkna9sV96VFHNmjXr169PRAwICOjRo0ejRo3gU44vpEQgAvXp02fp0qUetQ+kGedicwOocSh5VBxthAt2H3JEGAc08ldffdWwYUPSZalSpfCTVAo3dDR6v1+/flT7wsNg0gVG8Q4oDm7VqpUwFAShxo0bQyB4TLRTLP6pyJDhHsghYVoa4QZRhSn2OiitXZ+BlBFdu3Z1tjeyYMECAhhBVHgkTLqmU1o1yCNyVo6DUb5GGUjFihVDTSPbH3nkEfVXYZk2aNAAq0l4Ksy7ahbTJSEhQWWOIrf87bffdn0C2osvvjhgwAC8bMjk1AtTUlLo8eXoT9oYpl5hXqRIkbp168pjX7IBN48ye9++fUeOHBG5BTYj3ZV58+YRjWiKOfXa4sWLf/vtt7QCIVNaWhrUl2cdCY+BqWnELSFZqBRKlOgIqQ0bNuR6qiGfdfr06UYO0B4WzgMWvvXWW+3ataMlV7BgQXnN5DtP4JOpaUS7lFtC1z3H+Rs4TMSAdevW3bFDPs/LfpY8Fi0bklHkY0AzjGrLlZWQ2Eu+vr4kWWwI7GyKPt4ZJ8zedrYFtk3hlqhYf1Bk//79yCke01LFSuYZsgyNXsQv+ok7+o8Dmb6c52/duvXNN99Q9xkicbgGvgNNmjShigwJCbH3RBGzb0yD4D18+LDKSAwehJRctQ2BvLy8hMMSpIlB1x2WYCc2b948m3MdYA9GkbEymXejJUJ7R9gaZqcRX+LQ0FCVkeQODAIYI1/Vpk0bGCNjD90MElbhwoW/++67jh07ZrpBgHD4T+gbw6stZLuwOyywTdbChQsVR5YrV65p06ZyG2G0yPDhw8lTiYmJZJYvv/wSDY5U6tWrF/2KTNUPaibHqtBZXLhwYfny5cLusIA2QmgTZlQWlBGQqNuhC9Sh8vrll1+uXbuG//T++++jdum6401Xr16dzEVJxXs++OCDqampsg9PdUbQ4lOMjUZwaO7cubaftmaBaMQ9mDZtmspIYgw1Ha2M2rVrx8XFobL79u1bp06dAwcOIJU6dOiAIcS7Idjr1av36aef0sEICgqSr8V7VG+fqQMaqTioyH+ILiwLa2whOn/+fMVKBwOaiDJs2DD+pVdKpUaMkQqXuonglNERkDvdvPrqq9T5BKcnnnhCGIrk5OTNmzdnTKCSpj4+PunnQBAX5QOkm3UPh7AGjYgrRA6VkeQpbluNGjVgUlRUFLcNcvj7+0vHiIx2x6TKBx54AC+gbNmyZLqspHeusXbt2qtXr0rVLxxNm/R1lYgw2b2hfyenVXFtKktizAnLbGi8ZMkSxYlgshfRrFkzdBIPSGFktLuNR54hwoWFhUVEROBwUqMJQ4HluH79euIfEVEqd67n9ddfl7/FK6fVIxwL7uQBJjIuEpOEBWEZGu3cuXPv3r0qI2VA4sHXX38tp5oQk+QzRLX01sTq1asHDx48fvx4AhLRy/BjYpD5tPkoFXn/wMBA4YhAJFaZOqERQo0LI0Qh2uQ1Q6P00GUtWIZG1FMrVqxw6iXcmzskM/EsnUbh4eEjRoxISkoioxGNVIxyp4BxeubMGeHo99G4JfZwMbAEyS8cZul7770HwzC3iEbUBMQhPz8/JJohB9/mMSxDI3qckZGRzi7al199uYpSOByB9Jn26Zu1UyJVqlRJGArSZXR0NKaRcLCZaIcpRbwpX748eU0qJJq4kAn64jX07NmTJjSXh9WeN7vkGgvL0IgoQsGVu6OAoZHUVQSG3bt3b9y4EWFE54RgQAxA26pMjnMKdPdIarLU50PhCqRB3cvYA5m4AD6UgAR1+C2cJigKB7k/+eSToUOHLl68mGTHtQkrwEpHz5w/f56ARKdW/SXx8fFEGkohpBVEpGTjFvbv359/CQl0bRHCJBTDTz3D6kyf/ARZKcoISDQHiUwkUD5d/gqiwCGSXfoFIJW++uornmEkUmnmzJmWmJhrpaNn6G/s2LHj4MGD6i/hK47fyF0hqVF+Hzp0CNKcPn1aqlq5y7YhR5FkBJk3NjZW7rYmHElNOKa2Iat5DKtgksxriCFZr2UEvgNkglh4YLzE9R1z8gAWO08t40pI+JHVesKQkBC5RQRpZeDAgWQ09Me2bdvwrBEoiA8UEm1afwecnTKbI4g61GjCIcUQZ7KGJ+pQmklKoaPl5jvwO/u1eOnp2OSwGI1OnjxJvqBfhkGMSd2nT5/0ifT8uc+ePSvPLK9QocKqVaso78kmPD9jxgy+9AQecsTKlSvpe3D/aHUlJCSkGzlGgRsvhREfR4HGA7ou8lcwWNKIi1FZyUkWpp9INDL/2X4WO+0LZcqXG+qMHTt29OjRmzZt4jG3BIlDAT99+nSSFxwqVaoUtQ8RCE+PhtqECRMwqfkVfiDUoeRet24d95v80q1bN2NPzoPKkBWLa9CgQXT30NTpU3LT7StFMJ6gRc4lm5OIzTx/0nqnO4Y7kP4j7bbg4OCaNWvGxMQQfujI8qdHnOJKw6RJkyaho48dOwaTUCTkLwZwX2UTlyLccLsIWnMlVPI09VzfPxSKk3ZReJjdxFQZa00IO5w1S9qiAyq3p9m+ffu4ceNOnDhBXQ1jyHpkQMQQ+ppiTZKGbAiTeJzeFjUKeNaoIooAikr4lHHHHGJhrudAwngYaebVSzY8wvL48eOoCvoPhKKUlBQqJnpqcAidge6WipVoRJpDZRu7vTp+4+TJk6EypJH5FwbLpEkgQTPlonNHLlu4cCHfDTNvIGnDI4v5u0+dOhV5RGXEnduyZYucl53RAcdlpneb620eswJMTT/ujfhHZKpcuTItF+QazCZEnTp1ytnmHXUf/x3ZVzEt7HmAOixB4cp5F4QBnMC7NVDz5s2FoSCFQVliofyRz6VhFxoaOmTIEOEou/gR08GZt/z/syh//fVXQqkwN+xJI+E4uIP8IhzFHSnmjp2pmzZtmrs1jdkAYRQWFnbH4kbMLepHUhLPy4mX6m9ILbl06VJCkflPGvXQNefz5s1r3bq1MBTkHdJoNcRcUwAADgFJREFUpnvyU/bPmjULu4gSUiiDIEpAtcQOE7aNRpniPgdoRDRp0kQYjSVLlmR1rgPhcNGiRbTVhDKQWZ07d7bKLiU2lNhZAeuFspkcJ/vqwmhAlKx+5e3t/fnnn6tPJKKcHDNmjLPzq/IRHkQjWv0oVrqeLVu2NPy8YhJQVhssQdnu3bu//PLLQhlUeb/99puwDjyIRihceiOI3Nxtwp89EFtZ9VBh7QcffCCUQbtm5MiR1lrz7xE0wqqhBYu17efnV758ecMzGpVUViusaQP/+OOP6mtO8Bh//vlnfAFrbWdjfxphIiOJcCPxlPmKk1wMX0hEEy3T/Spozvfv39+pA5aXL1++cuVKyx2cZf9KjVDUqlUrurNoI+xsKGX4+bIhISGZHjjx6aef1q1bV12HRUdH4xK5ePhpvsDm0QjSEH4aN24st5Fs06aN4UtjiRzBwcF3O4T0fT/55BPKQ8X3wXaiCRgVFWXF3dlsTiNIM3jwYIIQXhEBiSxj+HpCqqq75TBavkuXLurL8pH/69atI6NZdIc/O9OIzutPP/0k+7K+DgijwV2PiIi4evVqxifxFEijtWvXVnwTOEQ6Gzt2LL1bYU3YmUZ0EjD9hDuBjqGqyqiI4S7p7KOPPrp7rn5WOHv2bFBQEDpdWBa2pRHKmipJuBlYjhmncGBHYSh07NjRx8dH8R3Q5suWLaORIqwM29Koffv2cosF90HOusw4jQlBjYp3amMQghl9D9POjlWEHWhEy5OQILuYZcqUwfGjzMY7dves0+Tk5L1796ZnNPzxBg0aUOSrHxSBGOrdu/ehQ4eExWEHGiGAKlasuHXrVtRu6dKlO3XqJA98FW5G+tJY9BANFuo1DGun1nGPHj3awLNy8xGWpxFt83bt2hEAatWq9fHHH2MtPv7448auGcoU169fj42NpcGCP96sWbM5c+bMmDHDqS0lFi9e/Pvvv9tjD3/Lu9jcQpiEU0yLA1ldsmTJPOCQcLT0yWhEQdqoq1atGj58eKNGjdQNaxIZ6UxuOWIDWJtG3LYPP/xQ5Dlu376dlJRE2JswYcL8+fPRQxjW6j0WqjPSGXaosAusPYmWrmdiYqLhk4dyhMxo5KPw8PBChQq1bdsW21pR0d+6dWvatGkDBw600/lr1o5GzZs3z105lpqaCv/uOKdGHRBX7mtbuXLlFi1alC1bVvEyCGPwb8qUKTY7w8/CEhtJ1KRJE6doRPxgPO7AzJkz16xZgy+AWYBh6O3t7dTskQIOBAYG0gbBK1JXY7jes2fPVtzE0kKwMI1q1qzp1JbkZKKQkBA4tG/fPvqpKSkpkZGR1FnEleoO8ODZZ59V3zILT0HuBaA4Pi0tjeosODjYctOJcoSFaUTryqkQkpCQMG7cuLi4uBs3bsgym57oSQforuP3EJaqVauGeym3z1J5T/V1t3zWzp07J0+ebMXpRDnCqjSitn/ppZfUPUaELVksPj4+07YDbY0jDkRFRS1atAgOwSRyFh/h1NnF2QA1NmnSJPVT4a0Fq9KoTp06Xl5e6sIInwaK3DGj424QqCATXY4dO3aQ9dQne2QPSIwaI53Z9Qwaq1ZqtD+dmscILWiCKp5EyzCEFCpKcXkGfZjs97DatWtX3759bXxOqCVphLJGEStmNALA0aNHw8LCLl26JJRB8YW7qB7taOSRNDOdkU0o+v777+0nqzPCkjSiRpO7SOeImzdv0vukwF6/fr1Qhpw21LlzZ8WdzjEO/vjjD6LXvHnzCGB37I7Vq1cve/Rfs4H1tBGGjfoRH2fPnuW+UufzQCgDWd2+fXtndxf94IMPqMI2b978zDPPwHJZRfLR1lr/mjtYLxr5+PhQlis6fgsXLixcuPDKlSuFMyC6tGvXTjgJYhjkrl+/vnDsAEkOpS4bM2YMSU3YHRaLRtwq+g+K8zGQtFg1x48fd6rzQCKj4aXoG90NIpmfnx8cgj0bNmw4ePCgoq63NCy292OxYsXatGlDulERv/RNkSY0H7LaLyZTIGX4COEayLwkNfokJUuWpHNnsw7a3bBYNEJz4OUoFlBTp0598sknT506JZSBM27UKh8ukooScysgIADpDZtPnDghbAorTRShe9WqVSva4yql/rFjx1q2bElOUd+ag3RGJlq6dCkuJR+R6cx87ANsSZVjuDOCa0hMTBw5cmRWy7StDitJbIwcf39/RbuIG4Zz7dT2LqQe7jR288aNGwl7c+fOvWMABjcuYi7W3RYpUoQgSjNk+vTpNICF7WAlGpUoUUJx70Q6rwQVp/xGQt2gQYNCQ0MvXrzYtGlT5FGLFi2kOuZfohTOEFUYxXz6scNO4d577+Vr0LZt2+XLl//www+lSpXK+9l27oNlkhoVfuvWrQkVKoNjYmKggrpXRKO+efPm0E7mTWJSUFBQZGTk+++/zzPUehMnTlywYAGBhL6HMAIEvBEjRvBu9piObZlKrVChQl26dKlSpYrKYPQTJFBUIUQFb29vghAxrFatWjD1888/j4iI4LNwnynaud9r164lIPn6+pLsILQ8ydoV8D5EO+o4KgD6JPIMU+vCMjQim/Tr10/l/hFUCCcII0XD5r777uNGMpheL22Thg0bHjhwoFy5cnhOcXFxK1asQFPLt0IbzZ8/n/fnMlBILh5bw+fSGaSOK1iwIBoOX8D8+19nBcvQiLJL0c6hfTZnzhz1EzYIQtw/khf3snTp0qmpqZjR9DSSk5P59462PCP37NkTHR3NYGwh5I6LB4zyDi+++CKeKmSiK5fr6eH5C8vQaNiwYYrntmAXkdGcbUGQVshW5EFs6HXr1uEeQaNMR8rTPyDT7t27r127xlXhNLqy0BsiklXpN8vlJRSMljjRMSOsQSNEyYABA1RmrB49enTy5MmYNMJ5cPNIXqQwXO8c53UwGGtqtwNcGE6ji5UX9OVN8AXgJTSly2uhLoo1aNSpU6fAwECVkWhhSqpcnxkFOZwSKNevX09KStq0aRPE5fa7eA4Jaqlo0aK05Bo0aID8gqBWCUvWoBGeDX/fHIeRkvD3aKXl5feYHEf02rdv36JFi/C4UTku7kIhZ8zVq1ePUg7PIiEhQZgeFnDAaMQqqiJaH5Ra+TLfGQZzy3v37v3aa6+tXLmSkOYileEiqXzGjBn04yjoDN8911hYIBp1794dOyfHYdw2PB46oDnO23cfuAbIFBYWhjVAuUcPBPnsivomMhHe8CAeeugh6jjCnjl3IDE7jchlQ4cOJcjnOBL2YOo4O0PNHaDow3OKioqiWizmgIsbdkHHN954o0aNGlhW/DdNuDWb2WnUrFkzHCMVtYHfiHmd62OBDQf+E1Y4TiaGEI6A+o6iWeHpp5+GTPwLjeCTqYxvU9OIjNCjRw8VZYAWwSqk1DfbAgyy25o1a7CCMAXo6bpofPPyqlWrYlfS2SUskeZMkuNMTSMfH59vv/2WP1mOI/l2zp07F9tQmA+EDeq4HTt2nDhxggRHy8VFvcybwCR8ATI+DpMZTsQ2NY3oujdu3FhloT5N+FGjRpl2eTzSmxxHFblr1y7uOp61i4cFILa8vLwwviETP8r+rsg/mJdGSApCEX+pHN1hMtrGjRuDgoJMvrQZU4DsRlhCgJOecDFc2V8QJsk38ff3r1ixIqHu3Llz+ZXjzEsjCpMPP/xQZWNXrOTx48fHxsYKK4AcR7eOivLw4cPPP/+8ShGaDciP+N04TK1bt6adsmXLlnz5LpnXfsQrUlwaSxPeDHW+OrjTCGSsRZpoI0aM4EcXvUr0OzqJnJ5f0cikNEKH0qRES6oMXr16tUVX8ECgnj170vdYsmTJ5cuXXQkkeJ7Lli3Lr/UCJqWRnwOKg7M5ctr8IH7ExMR89tln3bp1o8VLlMpFZEK200zMxwOQzKiNCNEUaDQm6QDkOJgihW6J1Rc4I5go4rZu3cp/BK1DGFY3BeTWtrNmzcrHLpAZaYSs/uijj6jRVAZPmjQpNDRU2AIXLlxAI9PSJ7vBJEXjOz4+fvTo0VhTIv9gRhph1H7xxRcq63j4c3fq1Mmp3UJMDswL+jmkOciEiU/rI/vJeigqQlFwcHD+9kZMt/iaqpXuh+LMkO3bt9tyN0W+GEuXLsWuXLFiBbKpbt26WY1kDBxyalWnO2A6GhGEXnnlFcUdXhcvXmzX3RQBxtKxY8fwKpGJWGh32x/01BYsWGCGeW2mW+6I6xgeHq6S0Wh0V6tWLSkpSdga0q1+4YUXunbt2rBhw/Sdcfn+8IeCXk4tDnYTzFXw8/cKCAhQXN0cERFhhr+gu0H9j78aFRVFh7FDhw5UptIRoLyfOHGiSf4C5qIRXdhGjRqpjMRuWbVqFW0Q4UmYN28eYWn48OGkM8xG85So5kpqpP8NGzYQjXLs6tOWevfdd+Pi4oRHAoufEJW/RX5GmKvgp9xNTExMTU3FUiN0owOyWpMa4oDVT/rNNWj+ZDwqOd9hLhrREjp48GBkZCQxaf/+/fQa+c49/PDDdyzdJ5fhOkZHR9u4TLMWzGg/onvkNq7oytjYWLoEx48fh2G4unJSNsEczy0lJUVomAPW2N+oaNGi3t7eFSpU8Pf3x1WihTlo0CBkptAwB6y096M81bpEiRJpaWnUvTqjmQfWPmtWwySw8LF8GuaBppGGAdA00jAAmkYaBkDTSMMAaBppGABNIw0DoGmkYQA0jTQMgKaRhgHQNNIwAJpGGgZA00jDAGgaaRgATSMNA6BppGEANI00DICmkYYB0DTSMACaRhoGQNNIwwBoGmkYAE0jDQPwfwAAAP//2+IuowAAAAZJREFUAwDcXsHDbE4b8AAAAABJRU5ErkJggg=="></head>
+<body>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ragdoll Sandbox</title>
+  <style>
+    body { margin:0; overflow:hidden; background:black; font-family:sans-serif; }
+    canvas { display:block; }
+    #introOverlay {
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background:black;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:48px;
+      z-index:10;
+      transition: opacity 3s linear;
+    }
+    #touchControls {
+      position:absolute; bottom:10px; left:50%; transform:translateX(-50%);
+      display:flex; gap:10px; z-index:15;
+      visibility:hidden;
+    }
+    .touchBtn {
+      padding:10px 20px; background:#444; color:white; font-size:20px;
+      border-radius:10px; user-select:none;
+    }
+  </style>
+</head>
+<body>
+<div id="introOverlay">Made By OrangeGames</div>
+<div id="touchControls">
+  <div class="touchBtn" id="btnRagdoll">0</div>
+  <div class="touchBtn" id="btnGravityNormal">1</div>
+  <div class="touchBtn" id="btnGravityZero">2</div>
+  <div class="touchBtn" id="btnWall">9</div>
+  <div class="touchBtn" id="btnBomb">Q</div>
+  <div class="touchBtn" id="btnReset">R</div>
+</div>
+<canvas id="game"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+<script>
+const { Engine, Render, Runner, World, Bodies, Body, Constraint, Mouse, MouseConstraint, Events, Composite, Query } = Matter;
+
+// ----------------- SETUP -----------------
+const canvas = document.getElementById("game");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const engine = Engine.create();
+const world = engine.world;
+world.gravity.y = 1;
+
+// Ground (static, unpickable)
+const ground = Bodies.rectangle(5000, 2050, 10000, 50, { isStatic:true, render:{fillStyle:"#666"} });
+World.add(world, ground);
+
+// ----------------- CAMERA -----------------
+let camera = { x:0, y:1950, dragging:false, dragStart:null };
+let lastMouse = { x:0, y:0 };
+let zoom = 1;
+
+// ----------------- MOUSE -----------------
+const mouse = Mouse.create(canvas);
+const mouseConstraint = MouseConstraint.create(engine,{
+  mouse,
+  constraint:{ stiffness:0.2, render:{visible:true} }
+});
+World.add(world, mouseConstraint);
+
+// ----------------- CAMERA & PICKUP -----------------
+let touchDragStart = null;
+let pickedBodies = new Set();
+
+// Exclude ground from being picked
+function getBodiesAtPointExcludingGround(point){
+    return Query.point(Composite.allBodies(world), point).filter(b => b !== ground);
+}
+
+// PC mouse
+canvas.addEventListener("mousedown", e=>{
+    const pos = { x: camera.x + e.offsetX / zoom, y: camera.y + e.offsetY / zoom };
+    const bodies = getBodiesAtPointExcludingGround(pos);
+    if (bodies.length > 0) {
+        bodies.forEach(b => { pickedBodies.add(b); Body.setStatic(b,true); });
+    } else {
+        camera.dragging = true;
+        camera.dragStart = { x:e.clientX, y:e.clientY };
+        lastMouse = { x: camera.x, y: camera.y };
+        mouseConstraint.constraint.stiffness = 0;
+    }
+});
+canvas.addEventListener("mousemove", e=>{
+    const pos = { x: camera.x + e.offsetX / zoom, y: camera.y + e.offsetY / zoom };
+    pickedBodies.forEach(b => Body.setPosition(b,pos));
+    if(camera.dragging){
+        camera.x = lastMouse.x + (camera.dragStart.x - e.clientX)/zoom;
+        camera.y = lastMouse.y + (camera.dragStart.y - e.clientY)/zoom;
+    }
+});
+canvas.addEventListener("mouseup", e=>{
+    pickedBodies.forEach(b => Body.setStatic(b,false));
+    pickedBodies.clear();
+    if(camera.dragging){ camera.dragging=false; mouseConstraint.constraint.stiffness=0.2; }
+});
+
+// Mobile touch
+canvas.addEventListener("touchstart", e=>{
+    const pos = { x: camera.x + e.touches[0].clientX / zoom, y: camera.y + e.touches[0].clientY / zoom };
+    const bodies = getBodiesAtPointExcludingGround(pos);
+    if (bodies.length>0){
+        bodies.forEach(b=>{ pickedBodies.add(b); Body.setStatic(b,true); });
+    } else { touchDragStart = { x:e.touches[0].clientX, y:e.touches[0].clientY, camX:camera.x, camY:camera.y }; }
+});
+canvas.addEventListener("touchmove", e=>{
+    const pos = { x: camera.x + e.touches[0].clientX / zoom, y: camera.y + e.touches[0].clientY / zoom };
+    pickedBodies.forEach(b=>Body.setPosition(b,pos));
+    if(touchDragStart){
+        const dx = e.touches[0].clientX - touchDragStart.x;
+        const dy = e.touches[0].clientY - touchDragStart.y;
+        camera.x = touchDragStart.camX - dx/zoom;
+        camera.y = touchDragStart.camY - dy/zoom;
+    }
+});
+canvas.addEventListener("touchend", e=>{
+    pickedBodies.forEach(b=>Body.setStatic(b,false));
+    pickedBodies.clear();
+    touchDragStart = null;
+});
+
+// ----------------- RAGDOLL -----------------
+let ragdolls=[], heavyBlocks=[], bombs=[];
+
+function createRagdoll(x,y){
+  const head=Bodies.circle(x,y,20,{restitution:0.2,render:{fillStyle:"white"}});
+  const torso=Bodies.rectangle(x,y+40,30,60,{density:0.002,render:{fillStyle:"white"}});
+  const armL=Bodies.rectangle(x-35,y+40,15,50,{render:{fillStyle:"white"}});
+  const armR=Bodies.rectangle(x+35,y+40,15,50,{render:{fillStyle:"white"}});
+  const legL=Bodies.rectangle(x-10,y+90,15,60,{render:{fillStyle:"white"}});
+  const legR=Bodies.rectangle(x+10,y+90,15,60,{render:{fillStyle:"white"}});
+  const joints=[
+    Constraint.create({ bodyA:head, pointA:{x:0,y:20}, bodyB:torso, pointB:{x:0,y:-30}, stiffness:0.6, render:{lineWidth:3,strokeStyle:'white'} }),
+    Constraint.create({ bodyA:armL, pointA:{x:0,y:-25}, bodyB:torso, pointB:{x:-20,y:-10}, stiffness:0.6, render:{lineWidth:3,strokeStyle:'white'} }),
+    Constraint.create({ bodyA:armR, pointA:{x:0,y:-25}, bodyB:torso, pointB:{x:20,y:-10}, stiffness:0.6, render:{lineWidth:3,strokeStyle:'white'} }),
+    Constraint.create({ bodyA:legL, pointA:{x:0,y:-30}, bodyB:torso, pointB:{x:-10,y:30}, stiffness:0.6, render:{lineWidth:3,strokeStyle:'white'} }),
+    Constraint.create({ bodyA:legR, pointA:{x:0,y:-30}, bodyB:torso, pointB:{x:10,y:30}, stiffness:0.6, render:{lineWidth:3,strokeStyle:'white'} })
+  ];
+  const comp=Composite.create();
+  Composite.add(comp,[head,torso,armL,armR,legL,legR,...joints]);
+  World.add(world,comp);
+  ragdolls.push({head,torso,armL,armR,legL,legR,joints,composite:comp});
+}
+
+// Initial ragdoll
+createRagdoll(500,1900);
+
+// ----------------- RENDER -----------------
+const render=Render.create({canvas, engine, options:{width:canvas.width,height:canvas.height,wireframes:false,background:"black",hasBounds:true}});
+Render.run(render);
+Runner.run(Runner.create(),engine);
+
+// ----------------- INPUT -----------------
+function getMousePos(){ return {x:camera.x+mouse.position.x/zoom, y:camera.y+mouse.position.y/zoom}; }
+function spawnWall(){ const m=getMousePos(); World.add(world,Bodies.rectangle(m.x,m.y,100,30,{isStatic:true,render:{fillStyle:"#888"}})); }
+function spawnHeavy(){ const m=getMousePos(); const heavy=Bodies.rectangle(m.x,m.y,80,80,{density:5,friction:0.8,restitution:0.1,render:{fillStyle:"#006400"}}); World.add(world,heavy); heavyBlocks.push(heavy); }
+function spawnBomb(){ const m=getMousePos(); const bomb=Bodies.circle(m.x,m.y,15,{density:5,friction:0.5,restitution:0.2,render:{fillStyle:"#a00"}}); World.add(world,bomb); bombs.push(bomb); setTimeout(()=>{ Composite.allBodies(world).filter(b=>b!==bomb).forEach(b=>{ const dx=b.position.x-bomb.position.x; const dy=b.position.y-bomb.position.y; const dist=Math.sqrt(dx*dx+dy*dy); if(dist<200){ Body.applyForce(b,b.position,{x:dx/dist*0.05,y:dy/dist*0.05}); } }); World.remove(world,bomb); bombs=bombs.filter(b=>b!==bomb); },3000);}
+function resetWorld(){ Composite.allBodies(world).forEach(b=>{ if(b!==ground) World.remove(world,b); }); ragdolls=[]; heavyBlocks=[]; bombs=[]; }
+
+// ----------------- KEYBOARD -----------------
+window.addEventListener("keydown", e=>{
+  switch(e.key){
+    case "0": createRagdoll(getMousePos().x,getMousePos().y); break;
+    case "1": world.gravity.y=1; break;
+    case "2": world.gravity.y=0; break;
+    case "8": spawnHeavy(); break;
+    case "9": spawnWall(); break;
+    case "q": case "Q": spawnBomb(); break;
+    case "r": case "R": resetWorld(); break;
+  }
+});
+
+// ----------------- TOUCH BUTTONS -----------------
+document.getElementById("btnRagdoll").addEventListener("touchstart",()=>createRagdoll(getMousePos().x,getMousePos().y));
+document.getElementById("btnGravityNormal").addEventListener("touchstart",()=>{ world.gravity.y=1; });
+document.getElementById("btnGravityZero").addEventListener("touchstart",()=>{ world.gravity.y=0; });
+document.getElementById("btnWall").addEventListener("touchstart",()=>spawnWall());
+document.getElementById("btnBomb").addEventListener("touchstart",()=>spawnBomb());
+document.getElementById("btnReset").addEventListener("touchstart",()=>resetWorld());
+
+// ----------------- SPAWN LOOP -----------------
+Events.on(engine,"beforeUpdate",()=>{
+  render.bounds.min.x = camera.x;
+  render.bounds.min.y = camera.y;
+  render.bounds.max.x = camera.x + canvas.width/zoom;
+  render.bounds.max.y = camera.y + canvas.height/zoom;
+});
+
+// ----------------- INTRO -----------------
+const intro=document.getElementById("introOverlay");
+const touchControls=document.getElementById("touchControls");
+setTimeout(()=>{
+  intro.style.opacity=0;
+  setTimeout(()=>{ intro.style.display="none"; touchControls.style.visibility="visible"; },3000);
+},2000);
+
+// ----------------- LOOP -----------------
+(function loop(){ requestAnimationFrame(loop); })();
+</script>
+</body>
+</html>
+
+</body>
